@@ -4,8 +4,8 @@
 import os
 
 ENTRY = (
-    "Grandma, I get paid to break computer programs on purpose before customers do, "
-    "then I write down exactly how I broke them."
+    "Grandma, I am the food taster for computer programs: I try them first and "
+    "write down what would have made customers sick."
 )
 
 
